@@ -1,0 +1,11 @@
+{
+  "name": "takapay-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Taka Pay Android app (opens your Taka Pay server full screen, no address bar)",
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  }
+}
